@@ -514,7 +514,8 @@ Enabled SGX using [sgx-software-enable](https://github.com/intel/sgx-software-en
 Working VRR flickering mitigations for *MSI MPG 321URX*
 
 - Decrease refresh rate to 120 Hz and try to lock 120 FPS
-- Increase the lower VRR range limit from 48 to 80 Hz using CRU
+- Increase the lower VRR range limit from 48 to 80 Hz using [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU)
+- Start frame doubling (LFC) at lowest multiplier using [NVIDIA G-SYNC Tweaks](https://github.com/Orbmu2k/NvidiaGsyncTweaks) (untested)
 
 *LG 27GP950-B* settings
 
