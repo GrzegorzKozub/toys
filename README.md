@@ -85,6 +85,7 @@ CPU cooler rear exhaust increases the CPU temperature under load by 5-10 °C.
     - SATA Controller(s): Disabled
   - Onboard Devices Configuration
     - Wi-Fi Controller: Disabled
+    - Bluetooth Controller: Disabled
     - LED Lighting
       - When system is in working state: Stealth Mode
   - NB Configuration
@@ -688,7 +689,7 @@ Only use *Spectral*, never *Matrix*. Prefer finer resolution and i1 Pro 3 or 2 r
 
 ## Gaming
 
-- GuliKit KingKong 2 Pro NS09
+- Steam Controller
 - Steam Deck 1TB OLED
 - Trimui Brick
 
