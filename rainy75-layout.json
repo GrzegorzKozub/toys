@@ -211,7 +211,7 @@
       "RGB_SPI",
       "KC_SLSH",
       "KC_RO",
-      "CUSTOM(8)",
+      "RGB_HUD",
       "KC_PGUP",
       "KC_NO",
       "KC_LCTL",
